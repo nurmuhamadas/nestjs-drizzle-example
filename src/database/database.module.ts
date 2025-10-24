@@ -3,6 +3,7 @@ import { DATABASE_CONNECTION } from './database-connection';
 import { ConfigService } from '@nestjs/config';
 import { Pool } from 'pg';
 import { drizzle } from 'drizzle-orm/node-postgres';
+import * as userSchema from '../users/schema';
 
 @Module({
   providers: [
@@ -14,12 +15,14 @@ import { drizzle } from 'drizzle-orm/node-postgres';
         });
 
         return drizzle(pool, {
-          schema: {},
+          schema: {
+            ...userSchema,
+          },
         });
       },
       inject: [ConfigService],
     },
   ],
-  exports: [],
+  exports: [DATABASE_CONNECTION],
 })
 export class DatabaseModule {}
