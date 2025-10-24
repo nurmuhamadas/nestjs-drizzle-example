@@ -18,6 +18,6 @@ export class PostsController {
 
   @Post()
   async createPosts(@Body() request: CreatePostRequest) {
-    return this.postsService.createPosts(request);
+    return this.postsService.createPosts(request, request.category);
   }
 }
