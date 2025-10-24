@@ -15,6 +15,13 @@
       "when": 1761285244363,
       "tag": "0001_short_leopardon",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1761286617635,
+      "tag": "0002_purple_blur",
+      "breakpoints": true
     }
   ]
 }
