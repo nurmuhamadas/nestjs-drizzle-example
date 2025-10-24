@@ -8,7 +8,7 @@ import {
 } from 'drizzle-orm/pg-core';
 import { posts } from 'src/posts/schema';
 
-export const categories = pgTable('category', {
+export const categories = pgTable('categories', {
   id: serial('id').primaryKey(),
   name: text('name').notNull(),
 });
